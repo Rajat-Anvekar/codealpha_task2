@@ -1,64 +1,53 @@
 # codealpha_task2
-CodeAlpha Task 2 – Stock Portfolio Tracker
+CodeAlpha Python Programming Internship
 
-📌 Project Overview
+Task 2: Stock Portfolio Tracker
 
-This project is a simple Stock Portfolio Tracker developed using Python as part of my CodeAlpha Python Programming Internship.
+Project Description
 
-The application calculates the total investment value based on stock names, quantities, and predefined stock prices.
+The Stock Portfolio Tracker is a Python project that helps manage stock portfolio information. It uses Python programming and CSV file handling to store portfolio data.
 
-🎯 Features
+Features
 
-- Displays available stocks and prices.
-- Accepts stock names from users.
-- Takes stock quantities as input.
-- Calculates individual stock investment values.
-- Calculates total investment value.
-- Saves portfolio information into a CSV file.
-- Handles invalid stock names and quantities.
+- Manage stock portfolio information.
+- Accept user input.
+- Store data using a CSV file.
+- Read and work with stored portfolio data.
 
-🛠️ Technologies Used
+Technologies Used
 
-- Python
-- Visual Studio Code
+- Python 3
+- CSV File Handling
+
+Concepts Used
+
+- Variables
+- Conditional statements
+- Loops
+- Functions
+- File handling
 - CSV module
 
-🧠 Python Concepts Used
+How to Run
 
-- Dictionaries
-- Lists
-- While loops
-- If-else statements
-- Basic arithmetic operations
-- User input and output
-- File handling
-- CSV file handling
+1. Install Python 3.
+2. Download both project files.
+3. Keep "stock_portfolio.py" and "stock_portfolio.csv" in the same folder.
+4. Open a terminal in that folder.
+5. Run:
 
-▶️ How to Run
+python stock_portfolio.py
 
-1. Install Python on your computer.
-2. Download or clone this repository.
-3. Open the project in VS Code.
-4. Run "stock_portfolio_tracker.py".
-5. Enter stock names and quantities.
-6. Type "done" to finish and view the portfolio.
-7. Check the generated "stock_portfolio.csv" file.
+File Structure
 
-📂 Project Files
+CodeAlpha_Task2_StockPortfolio/
+│
+├── stock_portfolio.py
+├── stock_portfolio.csv
+└── README.md
 
-- "stock_portfolio_tracker.py" – Main Python program.
-- "stock_portfolio.csv" – Saved portfolio information (generated after running the program).
-
-🎓 Internship Details
+Internship Details
 
 - Organization: CodeAlpha
 - Domain: Python Programming
 - Task: Task 2 – Stock Portfolio Tracker
-
-👨‍💻 Author
-
-Python Programming Intern
-
-🙏 Acknowledgement
-
-Thanks to CodeAlpha for providing this opportunity to develop practical Python programming skills.
